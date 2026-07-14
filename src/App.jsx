@@ -53,6 +53,7 @@ const GlobalIndexPage = safeLazy(() => import('@/pages/GlobalIndexPage.jsx'));
 const UyeRehberiPage = safeLazy(() => import('@/pages/UyeRehberiPage.jsx'));
 const SpecialKategorileriPage = safeLazy(() => import('@/pages/SpecialKategorileriPage.jsx'));
 const XStakeSystemPage = safeLazy(() => import('@/pages/XStakeSystemPage.jsx'));
+const SponsorshipPage = safeLazy(() => import('@/pages/SponsorshipPage.jsx'));
 const PackageContentsPage = safeLazy(() => import('@/pages/PackageContentsPage.jsx'));
 const ArticleDetailPage = safeLazy(() => import('@/pages/ArticleDetailPage.jsx'));
 const ArticlesPage = safeLazy(() => import('@/pages/ArticlesPage.jsx'));
@@ -144,6 +145,7 @@ function AppContent() {
               <Route path="/uyerehberi" element={<UyeRehberiPage />} />
               <Route path="/specialkategorileri" element={<SpecialKategorileriPage />} />
               <Route path="/xstakesistemi" element={<XStakeSystemPage />} />
+              <Route path="/sponsorluk" element={<SponsorshipPage />} />
               <Route path="/paketiceriklerimiz" element={<PackageContentsPage />} />
               <Route path="/kose-yazilari" element={<ArticlesPage />} />
               <Route path="/articles/:slug" element={<ArticleDetailPage />} />
