@@ -1,0 +1,91 @@
+
+# Dependencies
+node_modules/
+/.pnp
+.pnp.js
+
+# Testing
+/coverage
+.nyc_output/
+
+# Production
+/dist
+/build
+out/
+
+# Environment variables - CRITICAL: Never commit these.
+# Ignore the ENTIRE .env.* family (incl. bare .env.production / .env.staging /
+# .env.test etc.); only the two safe-to-commit files are excepted below.
+.env
+.env.*
+!.env.example
+!.env.ops
+# dotenvx private decryption key — re-ignored LAST so a broad "!.env.*" could
+# never accidentally expose it. NEVER commit.
+.env.keys
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+
+# Cache
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+.vuepress/dist
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn
+.yarn-integrity
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# Local development
+*.local
+
+# Git
+.git/
+
+# Security - Never commit sensitive data
+*.pem
+*.key
+*.cert
+secrets/
+credentials/

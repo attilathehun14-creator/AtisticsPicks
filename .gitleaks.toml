@@ -1,0 +1,34 @@
+# gitleaks config — pre-commit secret guard for this repo.
+# Built-in provider rules (AWS/Stripe/GitHub/Google/Supabase JWT, etc.) PLUS a
+# custom rule for DB connection strings with inline credentials (the class of
+# secret that leaked here: postgresql://user:PASSWORD@host).
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "db-connection-string-with-credentials"
+description = "Database connection string with an inline username:password"
+# postgres/postgresql/mysql/mongodb(+srv)/redis  ://  user : pass @ host
+regex = '''(?i)\b(postgres(ql)?|mysql|mongodb(\+srv)?|redis)://[^:@/\s]+:[^@/\s]+@'''
+keywords = ["postgres", "postgresql", "mysql", "mongodb", "redis"]
+tags = ["database", "credentials"]
+
+[allowlist]
+description = "Safe-by-design paths and documentation placeholders"
+paths = [
+  '''\.gitleaks\.toml$''',
+  '''\.githooks/.*''',
+  '''\.env\.example$''',          # placeholders only
+  '''\.env\.ops$''',             # dotenvx-encrypted (ciphertext + PUBLIC key)
+  '''package-lock\.json$''',
+]
+# Documentation placeholders (not real secrets)
+regexes = [
+  '''<secret>''',
+  '''<score-sync-worker-secret>''',
+  '''<jwt>''',
+  '''generate-a-long-random-secret''',
+  '''your-anon-key''',
+  '''DATABASE_URL=postgresql://\.\.\.''',  # usage-example in tools/db-url.mjs
+]

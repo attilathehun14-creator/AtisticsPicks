@@ -1,0 +1,22 @@
+#!/bin/sh
+# Pre-commit secret guard (gitleaks). Blocks commits whose STAGED changes
+# contain a secret (API key, token, DB connection string with credentials, ...).
+#
+# Enable once per clone:
+#   git config core.hooksPath .githooks
+# Requires gitleaks:  brew install gitleaks   (https://github.com/gitleaks/gitleaks)
+
+if ! command -v gitleaks >/dev/null 2>&1; then
+  echo "⚠ gitleaks kurulu degil — sir taramasi ATLANDI. Kur: brew install gitleaks" >&2
+  exit 0
+fi
+
+gitleaks git --staged --redact -c .gitleaks.toml
+if [ $? -ne 0 ]; then
+  echo "" >&2
+  echo "✖ COMMIT ENGELLENDI: staged degisikliklerde sir bulundu (yukari bak)." >&2
+  echo "  Gercek sir ise kaldir; yanlis pozitif ise .gitleaks.toml allowlist'e ekle." >&2
+  echo "  (Zorunlu atlama: git commit --no-verify — onerilmez)" >&2
+  exit 1
+fi
+exit 0

@@ -1,0 +1,14 @@
+[functions.record-article-like]
+verify_jwt = false
+
+[functions.mackolik-live-sync]
+verify_jwt = false
+
+[functions.mackolik-lp-secondary]
+verify_jwt = false
+
+[functions.mackolik-match-lookup]
+verify_jwt = true
+
+[functions.score-sync-worker]
+verify_jwt = false

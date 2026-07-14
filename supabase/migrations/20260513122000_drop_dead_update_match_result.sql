@@ -1,0 +1,14 @@
+-- update_match_result RPC was the only writer for match_result_audit_log,
+-- but its contract diverged from its sole caller (update-match-result edge
+-- function): RPC expected English status codes ('pending','win','loss',...)
+-- and dash-separated scores ('2-1'), while the edge function normalized to
+-- Turkish ('Kazandı','Kaybetti',...) and colon-separated scores ('2:1').
+--
+-- Every call therefore failed validation. The audit log stayed empty in
+-- production. The real admin path goes through admin_manage_entry instead,
+-- and audit logging has been moved to the daily_match_result_audit trigger
+-- (20260513121000_audit_daily_match_result_changes.sql).
+--
+-- Drop the dead RPC. The companion edge function 'update-match-result' and
+-- frontend component MatchResultEditor are deleted in the same commit.
+drop function if exists public.update_match_result(integer, text, text, uuid);

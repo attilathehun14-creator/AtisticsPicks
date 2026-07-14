@@ -1,0 +1,86 @@
+{
+  "header": {
+    "home": "Ana Sayfa",
+    "tickets": "Ticket Paketleri",
+    "howToFollow": "Nasıl Takip Edilir?",
+    "howToRegister": "Nasıl Üye Olunur?",
+    "corporate": "Kurumsal",
+    "login": "Giriş Yap",
+    "register": "Kayıt Ol",
+    "logout": "Çıkış Yap",
+    "myProfile": "Profilim",
+    "changePassword": "Şifre Değiştir",
+    "notifications": "Bildirimler",
+    "noNotifications": "Yeni bildirim yok.",
+    "allNotifications": "Tüm Bildirimler",
+    "tuttolig": "Tuttolig",
+    "leaderboard": "Liderlik Tablosu",
+    "globalIndex": "İmza Maçı Tavsiyesi"
+  },
+  "footer": {
+    "followUs": "Bizi Takip Edin",
+    "rightsReserved": "Tüm hakları saklıdır.",
+    "companyName": "ATISTICS MEDYA VE DANIŞMANLIK HİZMETLERİ LİMİTED ŞİRKETİ",
+    "disclaimerTitle": "Yasal Uyarı",
+    "disclaimerText": "Sitemizde yer alan tahmin ve istatistikler tamamen bilgilendirme amaçlıdır. Hiçbir şekilde yatırım tavsiyesi niteliği taşımaz. Kullanıcıların bu bilgilere dayanarak yapacakları her türlü işlem kendi sorumluluklarındadır. Sitemiz, bu işlemlerden doğabilecek hiçbir kayıptan sorumlu tutulamaz. 18 yaşından küçüklerin bahis oynaması yasaktır."
+  },
+  "homePage": {
+    "dailyMatches": "Günün Maçları",
+    "noMatches": "Bugün için gösterilecek maç bulunmamaktadır.",
+    "signatureMatch": "Günün İmza Maçı",
+    "noSignatureMatch": "Bugün için imza maçı bulunmamaktadır.",
+    "whatsappRoll": "Günün Alternatif Kombinesi",
+    "noWhatsappRoll": "Bugün için Günün Alternatif Kombinesi bulunmamaktadır.",
+    "gununKombinesi": "Günün Kombinesi",
+    "noGununKombinesi": "Bugün için Günün Kombinesi bulunmamaktadır.",
+    "playerPredictions": "Oyuncu Tahminleri",
+    "noPlayerPredictions": "Bugün için oyuncu tahmini bulunmamaktadır.",
+    "globalIndex": "İmza Maçı Tavsiyesi",
+    "noGlobalIndex": "Bugün için İmza Maçı Tavsiyesi verisi bulunmamaktadır.",
+    "disclaimer": "Web sitemiz üzerinden erişilebilen ve ticket sistemi ile görüntülenebilen tüm içeriklerimiz, veriye dayalı analiz, yorum ve değerlendirme amacıyla sunulmaktadır. Bu içerikler, herhangi bir kazanç garantisi taşımamakta ve yalnızca bilgilendirme amacı gütmektedir.\n\nKullanıcılar, sitemizde sunulan istatistiksel verileri ve tahminleri çeşitli alanlarda kendi takdirleri doğrultusunda değerlendirebilirler. Ancak bu verilerin kullanılmasıyla bağlantılı olarak herhangi bir şans oyunu veya bahis aktivitesine katılımı tavsiye veya teşvik etmemekteyiz.\n\nSitedeki tüm analiz, yorum ve tahminler kişisel görüş ve verilere dayanılarak hazırlanmış öngörüler olup, kullanıcıya maddi veya manevi herhangi bir kazanç vaadinde bulunmaz.\n\nŞans oyunları ve benzeri aktivitelerde sorumluluk bilinciyle hareket etmek esastır. Bu tür oyunlara kontrolsüz katılım, maddi kayıplar veya psikolojik sorunlar gibi istenmeyen sonuçlara yol alabilir. Bu doğrultuda, kullanıcılarımızın gerekli hassasiyeti göstermelerini önemle rica ederiz.",
+    "updateInfo": "Web sitemiz ve uygulamamız her gece Türkiye saati ile 03:00'da güncellenmektedir.",
+    "error": "Bir hata oluştu.",
+    "noData": "Veri bulunamadı.",
+    "yesterdayWon": "Dünün çalışması: {{odd}} oran ile kazandı!",
+    "yesterdayLost": "Dünün çalışması başarısız oldu.",
+    "signatureMatchSuggestion": "İMZA MAÇI TAVSİYESİ",
+    "signatureMatchSuggestionDescription": "Bu bölümde, uzman ekibimiz tarafından detaylı analizlerle belirlenen, güvendiğimiz 'İmza Maçı' tavsiyesini ve oranı bulabilirsiniz."
+  },
+  "resultStatus": {
+    "Kazandı": "Kazandı",
+    "Kaybetti": "Kaybetti",
+    "Bekleniyor": "Bekleniyor",
+    "İptal Edildi": "İptal Edildi",
+    "Ertelendi": "Ertelendi"
+  },
+  "communityPoll": {
+    "title": "Topluluk Anketi",
+    "loginToVote": "Oy kullanmak için giriş yapmalısınız.",
+    "noActivePoll": "Şu anda aktif bir anket bulunmamaktadır.",
+    "fetchErrorTitle": "Anket Yüklenemedi",
+    "fetchErrorDescription": "Anket verileri yüklenirken bir sorun oluştu.",
+    "loginRequiredTitle": "Giriş Gerekli",
+    "loginRequiredDescription": "Oy kullanmak için lütfen giriş yapın.",
+    "voteSuccessTitle": "Oy Kullanıldı",
+    "voteSuccessDescription": "Oyunuz başarıyla kaydedildi. Teşekkürler!",
+    "voteErrorTitle": "Hata",
+    "voteErrorDescription": "Oyunuz kaydedilirken bir sorun oluştu.",
+    "alreadyVotedError": "Bu ankete zaten oy kullandınız."
+  },
+  "ticketsPage": {
+    "title": "Bilet Paketleri",
+    "backToHome": "Anasayfaya Geri Dön",
+    "kdvInfo": "Fiyatlarımıza KDV dahildir. Satın aldığınız data hizmetine ilişkin faturanız tarafınıza 7 iş günü içinde iletilecektir.",
+    "description": "Bilet alarak kilitli analizleri açabilir, kazanma şansınızı artırabilirsiniz.",
+    "mostPopular": "En Popüler",
+    "discount": "İNDİRİM",
+    "purchase": "Satın Al",
+    "registerWithWhatsapp": "Whatsapp ile Kayıt Ol!",
+    "whatsappPackDesc": "30 gün boyunca Delux, Spor Toto Özel, tüm Canlı Odalar (Türkiye ve yurt dışı) ve aylık özel Atilla Özel içeriklerine tam erişim.",
+    "monthlyPackage": "Aylık Paket",
+    "campaignPrice": "Kampanyalı Fiyat"
+  },
+  "ticketInfoPage": {
+    "backToHome": "Anasayfaya Dön"
+  }
+}

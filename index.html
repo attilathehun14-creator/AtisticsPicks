@@ -1,0 +1,98 @@
+
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Favicon: was a 3.5 MB / 1890×1890 PNG hosted on Supabase Storage — every
+         visitor's browser hit that URL on load and Lighthouse pinned the page's
+         LCP at 23s because of it. Switched to the existing 9 KB header logo
+         (WebP, 128×128) which all modern browsers accept as an icon. -->
+    <link rel="icon" type="image/webp" href="/logo-header.webp" />
+    <link rel="apple-touch-icon" href="/logo-header.webp" />
+    <!-- Task 10: Optimized Viewport Meta Tag -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, minimum-scale=1.0" />
+    <meta name="theme-color" content="#0f172a" />
+    
+    <!-- Content Security Policy - XSS Protection (Enhanced)
+         frame-ancestors HTTP header (nginx) tarafında set ediliyor — meta'da tarayıcı ignore eder. -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https: blob:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://www.google-analytics.com https://region1.google-analytics.com https://cloudflareinsights.com; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests;">
+
+    <!-- Additional Security Headers (Meta Tags) -->
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="X-Frame-Options" content="DENY">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    
+    <title>AtisticsPicks | Tahmin ve Analiz'de yeni bir çağ açılıyor...</title>
+
+    <!-- Google tag (gtag.js) — production only, deferred to idle.
+         GTM eval was producing ~240ms cumulative blocking time on mobile
+         (3 long tasks, 152 KB script). dataLayer + gtag() stubs run
+         immediately so any early calls queue up; the actual script load
+         is parked behind requestIdleCallback or window.load so it never
+         competes with vendor-react and the app's first paint. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-7W8WKH2J20');
+
+      if (!window.location.hostname.includes('localhost') && !window.location.hostname.includes('127.0.0.1')) {
+        var loadGtm = function() {
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=G-7W8WKH2J20';
+          document.head.appendChild(s);
+        };
+        if ('requestIdleCallback' in window) {
+          requestIdleCallback(loadGtm, { timeout: 4000 });
+        } else {
+          window.addEventListener('load', function() { setTimeout(loadGtm, 1500); });
+        }
+      }
+    </script>
+
+    <!-- Preload critical fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <!-- Supabase: every page hits this origin for data + auth — preconnect saves the DNS + TLS handshake (~100-300ms) on the first request. -->
+    <link rel="preconnect" href="https://ksyklydaapcnucqxanam.supabase.co" crossorigin />
+    <link rel="dns-prefetch" href="https://ksyklydaapcnucqxanam.supabase.co" />
+
+    <!-- SEO Meta Tags -->
+    <!-- data-react-helmet="true": Helmet kullanan sayfalar (bio vb.) bu statik
+         description'ı kendi tag'i sayıp sayfaya-özel doğrusuyla DEĞİŞTİRİR (tek
+         description kalır). Helmet kullanmayan sayfalarda Helmet hiç çalışmadığı
+         için bu tag aynen kalır ve sitenin varsayılan açıklaması olur. -->
+    <meta name="description" data-react-helmet="true" content="AtisticsPicks, uzman analistlerin hazırladığı günlük futbol maçı tahminleri ve detaylı analizler sunar. İmza maçları, WhatsApp özel rolleri ve daha fazlası.">
+    <meta name="keywords" content="futbol tahminleri, maç analizi, bahis ipuçları, iddaa tahmin, atisticspicks, atistics analiz, imza maçı, whatsapp roll">
+    <meta name="author" content="AtisticsPicks">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://atisticspicks.com/"> 
+    <meta property="og:title" content="AtisticsPicks | Uzman Futbol Tahminleri ve Analizleri">
+    <meta property="og:description" content="Uzman analistlerin hazırladığı günlük futbol maçı tahminleri ve detaylı analizler. İmza maçları, WhatsApp özel rolleri ve daha fazlası.">
+    <meta property="og:image" content="/logo_social.png"> 
+    <meta property="og:site_name" content="AtisticsPicks">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://atisticspicks.com/">
+    <meta property="twitter:title" content="AtisticsPicks | Uzman Futbol Tahminleri ve Analizleri">
+    <meta property="twitter:description" content="Uzman analistlerin hazırladığı günlük futbol maçı tahminleri ve detaylı analizler. İmza maçları, WhatsApp özel rolleri ve daha fazlası.">
+    <meta property="twitter:image" content="/logo_social.png">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      // Inline mobile optimization — was previously src/lib/mobileOptimizations.js
+      function applyMobileOptimizations() {
+        document.body.classList.toggle('mobile-optimized', window.innerWidth <= 768);
+      }
+      applyMobileOptimizations();
+      window.addEventListener('resize', applyMobileOptimizations, { passive: true });
+    </script>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

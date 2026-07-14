@@ -1,0 +1,3 @@
+-- Baseline placeholder for a remote migration that exists in the linked Supabase
+-- project but is not present in this repository. Intentionally left empty so the
+-- local migration history stays aligned without changing the database.
