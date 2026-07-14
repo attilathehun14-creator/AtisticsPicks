@@ -9,7 +9,7 @@ import { useTranslation } from 'react-i18next';
 import { Badge } from '@/components/ui/badge';
 import { sanitizeInput } from '@/lib/xssProtection.jsx';
 
-const navLinkClasses = "flex items-center px-2 py-1.5 text-xs font-normal rounded-md transition-colors relative group";
+const navLinkClasses = "flex items-center px-1.5 py-1.5 text-[11px] font-normal rounded-md transition-colors relative group whitespace-nowrap";
 const activeNavLinkClasses = "bg-slate-700 text-white font-medium";
 const inactiveNavLinkClasses = "text-slate-400 hover:bg-slate-700/50 hover:text-white";
 
@@ -65,7 +65,8 @@ export function Header() {
     { to: "/tuttolig", label: 'Tuttolig' },
     { to: "/ticket-paketleri", label: 'Ticket Paketleri' },
     { to: "/ticket-nedir", label: 'Ticket Nedir?' },
-    { to: "/xstakesistemi", label: 'X Stake Sistemi' }
+    { to: "/xstakesistemi", label: 'X Stake Sistemi' },
+    { to: "/sponsorluk", label: 'Sponsorluk' }
     // Not: "Atilla Arda Bora Kimdir" linki kasıtlı olarak üst menüde YOK —
     // küçük ekranda navbar taşıyordu. Sadece Footer'da tutuluyor.
   ];
