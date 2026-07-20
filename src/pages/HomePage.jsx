@@ -14,7 +14,6 @@ import { isProfileStale } from '@/lib/validateProfileData.js';
 
 import { safeLazy } from '@/lib/safeLazy.jsx';
 
-const WhatsappRollSection = safeLazy(() => import('@/components/home/WhatsappRollSection.jsx'));
 const GununKombinesiSection = safeLazy(() => import('@/components/home/GununKombinesiSection.jsx'));
 const DailyMatchesSection = safeLazy(() => import('@/components/home/DailyMatchesSection.jsx'));
 const PlayerPredictionsSection = safeLazy(() => import('@/components/home/PlayerPredictionsSection.jsx'));
@@ -174,13 +173,7 @@ export default function HomePage() {
             </div>
           ) : null}
 
-          {showRoll ? (
-            <ErrorBoundary>
-              <Suspense fallback={<SectionSkeleton height="220px" />}>
-                <WhatsappRollSection selectedDate={selectedDate} homeFilter={homeFilter} onStatus={onRollStatus} />
-              </Suspense>
-            </ErrorBoundary>
-          ) : null}
+
 
           {showKombine ? (
             <ErrorBoundary>
