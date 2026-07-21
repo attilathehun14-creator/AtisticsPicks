@@ -204,11 +204,6 @@ export function DununIstatistikleri() {
                     </h3>
                     <div className="text-xs text-slate-300 space-y-2 bg-slate-900/50 p-4 rounded-xl border border-slate-800/50">
                         <div className="flex justify-between items-center">
-                            <span className="font-semibold text-blue-300">Atilla Özel Roll</span>
-                            <span className="font-mono bg-slate-800 px-2 py-0.5 rounded text-emerald-400">{summary.roll.won}W - <span className="text-red-400">{summary.roll.lost}L</span></span>
-                        </div>
-                        <div className="w-full h-px bg-slate-800"></div>
-                        <div className="flex justify-between items-center">
                             <span className="font-semibold text-cyan-300">Günün Kombinesi</span>
                             <span className="font-mono bg-slate-800 px-2 py-0.5 rounded text-emerald-400">{summary.kombine.won}W - <span className="text-red-400">{summary.kombine.lost}L</span></span>
                         </div>
